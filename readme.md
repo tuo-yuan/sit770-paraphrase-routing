@@ -11,9 +11,9 @@
 | File | Purpose |
 |------|---------|
 | `run_experiment.py` | Scores completions, runs the voting/routing analysis, prints all tables, saves `cost_accuracy.pdf`. |
-| `generate_data.py`  | Task 2.2 data generation: paraphrase docstrings, sample completions from gpt-4o-mini and deepseek-v3, evaluate. Needs API keys. |
-| `completions.json`  | `{model: {task_id: {variant: [completion, ...]}}}` from Task 2.2. |
-| `metrics.json`      | Task 2.2 logged metrics; used as a reproduction sanity check. |
+| `generate_data.py`  | Data generation: paraphrase docstrings, sample completions from gpt-4o-mini and deepseek-v3, evaluate. |
+| `completions.json`  | `{model: {task_id: {variant: [completion, ...]}}}` stores every code completion the models generated and it's the raw data. |
+| `metrics.json`      | logged metrics; used as a reproduction sanity check. |
 | `paraphrases.json`  | The five docstring paraphrases per problem. |
 
 ## usage
