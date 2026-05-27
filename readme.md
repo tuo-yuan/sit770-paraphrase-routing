@@ -1,10 +1,10 @@
 # Code for SIT770 Task 2.3HD.
 
 - `run_experiment.py` reproduces every number in the paper (Table 1, Table 2,
-  Figure 1) by **re-analysing the Task 2.2 completions offline** — no API calls.
-- `generate_data.py` is the Task 2.2 pipeline that produced the data
+  Figure 1) by **re-analysing the existing mertics files** so no API calls.
+- `generate_data.py` is the pipeline that produced the data
   (paraphrase, sample, evaluate). It needs API keys and is included for
-  provenance; you do not need it to reproduce the paper.
+  provenance. You do not need it to reproduce the paper.
 
 ## Files
 
