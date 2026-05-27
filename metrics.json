@@ -1,0 +1,38 @@
+{
+  "gpt-4o-mini": {
+    "per_variant_pass1": {
+      "v0_original": 0.8329268292682926,
+      "v1_verbose": 0.801219512195122,
+      "v2_terse": 0.8079268292682927,
+      "v3_decomposed": 0.8304878048780487,
+      "v4_no_examples": 0.7689024390243903
+    },
+    "mean_pass1": 0.8082926829268293,
+    "per_problem_std_avg": 0.10209186748648791,
+    "consistency_rate": 0.774390243902439
+  },
+  "deepseek-v3": {
+    "per_variant_pass1": {
+      "v0_original": 0.8170731707317073,
+      "v1_verbose": 0.7920731707317074,
+      "v2_terse": 0.802439024390244,
+      "v3_decomposed": 0.8554878048780488,
+      "v4_no_examples": 0.8365853658536585
+    },
+    "mean_pass1": 0.8207317073170731,
+    "per_problem_std_avg": 0.11365105047222661,
+    "consistency_rate": 0.7439024390243902
+  },
+  "deepseek-v4-flash": {
+    "per_variant_pass1": {
+      "v0_original": 0.6091463414634146,
+      "v1_verbose": 0.5865853658536585,
+      "v2_terse": 0.5676829268292682,
+      "v3_decomposed": 0.5640243902439025,
+      "v4_no_examples": 0.5780487804878048
+    },
+    "mean_pass1": 0.5810975609756097,
+    "per_problem_std_avg": 0.13028781072821546,
+    "consistency_rate": 0.6890243902439024
+  }
+}
